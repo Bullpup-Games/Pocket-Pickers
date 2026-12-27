@@ -1,0 +1,115 @@
+{
+  "frames": {
+    "PP_MM_Anim_Rough_PLAYER_05": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 1200
+      }
+    },
+    "PP_MM_Anim_Rough_PLAYER_01": {
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 1200
+      }
+    },
+    "PP_MM_Anim_Rough_PLAYER_02": {
+      "frame": {
+        "x": 3840,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 1200
+      }
+    },
+    "PP_MM_Anim_Rough_PLAYER_03": {
+      "frame": {
+        "x": 0,
+        "y": 1200,
+        "w": 1920,
+        "h": 1200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 1200
+      }
+    },
+    "PP_MM_Anim_Rough_PLAYER_04": {
+      "frame": {
+        "x": 1920,
+        "y": 1200,
+        "w": 1920,
+        "h": 1200
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1200
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 1200
+      }
+    }
+  },
+  "meta": {
+    "app": "Sprite Sheet Maker",
+    "version": "1.0",
+    "image": "spritesheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 5760,
+      "h": 2400
+    },
+    "scale": "1"
+  }
+}
