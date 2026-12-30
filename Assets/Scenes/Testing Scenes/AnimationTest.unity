@@ -130,6 +130,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3680518264115094353, guid: eb7adbbeb289be043a27aa3170a2fdec, type: 3}
+      propertyPath: transition
+      value: 
+      objectReference: {fileID: 1798190552}
     - target: {fileID: 3810449857217458191, guid: eb7adbbeb289be043a27aa3170a2fdec, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1376,6 +1380,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1776688345}
   m_CullTransparentMesh: 1
+--- !u!95 &1798190552 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4731533675336017813, guid: eb7adbbeb289be043a27aa3170a2fdec, type: 3}
+  m_PrefabInstance: {fileID: 25154175}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1814281369
 GameObject:
   m_ObjectHideFlags: 0
